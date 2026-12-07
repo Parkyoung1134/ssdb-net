@@ -1,0 +1,29 @@
+{
+  "model": "SSDB-Net",
+  "channels": 192,
+  "bands": ["B2", "B3", "B4", "B8"],
+  "scale": 4,
+  "seed": 42,
+  "steps": 30000,
+  "batch_size": 8,
+  "microbatch_size": 1,
+  "loss": "L1 + SAM",
+  "sam_weight": 0.03729560936303297,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0002,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "weight_decay": 0,
+  "scheduler": "CosineAnnealingLR",
+  "minimum_learning_rate": 0.000001,
+  "amp": true,
+  "augment": true,
+  "patch_size": 64,
+  "pretrained": false,
+  "manifest": "../data/sen2venus/manifest_v7_b2b3b4b8_x4.json",
+  "split": "../data/sen2venus/splits_v7_b2b3b4b8_x4_seed42.json",
+  "checkpoint_selection": "highest val100 PSNR",
+  "selected_step": 27000
+}
