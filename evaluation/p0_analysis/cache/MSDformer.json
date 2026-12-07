@@ -1,0 +1,18 @@
+{
+  "model": "MSDformer",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/suformer_kci/basicsr_priority_20261021/runs/msdformer/best.pt",
+  "checkpoint_sha256": "d9d1664718f8ddcc08a5866570bfa3e451b9edb8e6b4ae65950fb06b0c984f6f",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 75.24933695793152
+}

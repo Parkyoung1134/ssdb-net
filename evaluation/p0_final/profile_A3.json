@@ -1,0 +1,21 @@
+{
+  "model": "A3",
+  "params": 12261700,
+  "ratio_to_edsr": 15.872422059866722,
+  "macs": 66620302080.0,
+  "ms_per_patch": 8.350208282470703,
+  "mean_ms_per_patch": 8.413560304641724,
+  "shape": [
+    1,
+    4,
+    256,
+    256
+  ],
+  "batch_size_latency": 1,
+  "precision_latency": "float32",
+  "device": "NVIDIA GeForce RTX 3090",
+  "warmup": 20,
+  "timed_iterations": 100,
+  "thop_instrumentation": "standard THOP formulas; unique module registration and guaranteed hook cleanup",
+  "zero_init_max_error": 0.0
+}

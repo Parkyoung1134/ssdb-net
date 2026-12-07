@@ -1,0 +1,16 @@
+{
+  "requested_lock_mhz": [
+    1400,
+    1400
+  ],
+  "applied_by_current_process": false,
+  "user_confirmed": true,
+  "observed_supported_clock_mhz": 1410,
+  "observed_sm_mhz": 1410,
+  "persistence": "Enabled",
+  "sudo_command": "sudo -n nvidia-smi -lgc 1400,1400",
+  "sudo_error": "sudo: a password is required",
+  "direct_command": "nvidia-smi -lgc 1400,1400",
+  "direct_error": "The current user does not have permission to change clocks",
+  "verified_fixed_range": false
+}

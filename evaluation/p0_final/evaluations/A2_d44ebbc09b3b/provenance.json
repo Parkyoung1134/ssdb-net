@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/p0_final/runs/A2/best.pt",
+  "sha256": "d44ebbc09b3b60e6f47fc677900b8fd5ebd93868a5f72aa3a3b88724af8238eb",
+  "step": 27000,
+  "model_spec": {
+    "name": "A2",
+    "factory": "scformer_lab.models.mddnet:MDDNet",
+    "config": {
+      "variant": "A2",
+      "channels": 192
+    }
+  },
+  "selection": "val100 PSNR best",
+  "n_patches": 2357,
+  "n_groups": 8
+}

@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/p0_final/runs/A3/best.pt",
+  "sha256": "32d35f215042c9e01ad7a05ec8768818a6f8fc312c22a827b7cfd2e96b9711fc",
+  "step": 28000,
+  "model_spec": {
+    "name": "A3",
+    "factory": "scformer_lab.models.mddnet:MDDNet",
+    "config": {
+      "variant": "A3",
+      "channels": 192
+    }
+  },
+  "selection": "val100 PSNR best",
+  "n_patches": 2357,
+  "n_groups": 8
+}

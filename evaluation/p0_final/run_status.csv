@@ -1,0 +1,4 @@
+model,status,last_step,checkpoint_step,completed,best_step,skipped_updates
+A1,EVALUATED,30000,30000,True,24000,10
+A2,EVALUATED,30000,30000,True,27000,8
+A3,EVALUATED,30000,30000,True,28000,10

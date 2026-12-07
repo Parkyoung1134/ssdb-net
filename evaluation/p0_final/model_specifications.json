@@ -1,0 +1,26 @@
+{
+  "A1": {
+    "name": "A1",
+    "factory": "scformer_lab.models.mddnet:MDDNet",
+    "config": {
+      "variant": "A1",
+      "channels": 192
+    }
+  },
+  "A2": {
+    "name": "A2",
+    "factory": "scformer_lab.models.mddnet:MDDNet",
+    "config": {
+      "variant": "A2",
+      "channels": 192
+    }
+  },
+  "A3": {
+    "name": "A3",
+    "factory": "scformer_lab.models.mddnet:MDDNet",
+    "config": {
+      "variant": "A3",
+      "channels": 192
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model": "HAT",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/suformer_kci/basicsr_priority_20261021/runs/hat/best.pt",
+  "checkpoint_sha256": "c787517c02fcce7baf3ce73be0d60bf6bf5efe34b9e238e50541565b93716226",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 149.06046342849731
+}

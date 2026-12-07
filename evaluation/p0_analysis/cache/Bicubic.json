@@ -1,0 +1,18 @@
+{
+  "model": "Bicubic",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": null,
+  "checkpoint_sha256": null,
+  "selection": "bicubic interpolation",
+  "elapsed_sec": 3.0589025020599365
+}

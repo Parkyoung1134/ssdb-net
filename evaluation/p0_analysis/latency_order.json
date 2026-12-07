@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "order": [
+    "HAT",
+    "EDSR",
+    "MSDformer",
+    "SwinIR",
+    "PFT",
+    "ESSAformer",
+    "RCAN",
+    "SSPSR",
+    "Ours"
+  ],
+  "rounds": 2
+}

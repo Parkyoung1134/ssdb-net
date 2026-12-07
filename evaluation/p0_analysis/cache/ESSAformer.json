@@ -1,0 +1,18 @@
+{
+  "model": "ESSAformer",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/suformer_kci/basicsr_priority_20261021/runs/essaformer/best.pt",
+  "checkpoint_sha256": "88ff3cc7442732889303ff63ac68fac2f67e2a73b5207d560409d128776df62b",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 243.63716292381287
+}

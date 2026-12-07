@@ -1,0 +1,9 @@
+group_id,short_id,site
+ARM:date_tile:20180405:14spf,ARM-1,ARM
+ARM:date_tile:20190321:14spf,ARM-2,ARM
+ARM:date_tile:20190629:14spf,ARM-3,ARM
+ARM:date_tile:20191206:14spf,ARM-4,ARM
+ARM:date_tile:20200325:14spf,ARM-5,ARM
+ARM:date_tile:20200802:14spf,ARM-6,ARM
+NARYN:date_tile:20180829:43tfg,NARYN-1,NARYN
+NARYN:date_tile:20200512:43tfg,NARYN-2,NARYN

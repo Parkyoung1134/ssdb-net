@@ -1,0 +1,18 @@
+{
+  "model": "RCAN",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/suformer_kci/basicsr_priority_20261021/runs/rcan/best.pt",
+  "checkpoint_sha256": "8eb43c6ce540091f9cc0b35273dfa328f6993c4dedb91b113fe69eb3a2d185e0",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 57.34158992767334
+}

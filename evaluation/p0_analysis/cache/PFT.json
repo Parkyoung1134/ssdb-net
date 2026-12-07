@@ -1,0 +1,18 @@
+{
+  "model": "PFT",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/suformer_kci/basicsr_priority_20261021/runs/pft/best.pt",
+  "checkpoint_sha256": "ea413d53dafd43b6923e1a2ba6a6d4d6645b5fd02249dae0a4a1fd3c886b93b6",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 1611.9366745948792
+}

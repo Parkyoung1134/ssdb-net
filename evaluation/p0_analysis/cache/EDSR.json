@@ -1,0 +1,18 @@
+{
+  "model": "EDSR",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/suformer_kci/basicsr_priority_20261021/runs/edsr/best.pt",
+  "checkpoint_sha256": "fe1a39c79a72172751f50f2f31d551cc437448ac823681936d571dd4892f7423",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 7.150763750076294
+}

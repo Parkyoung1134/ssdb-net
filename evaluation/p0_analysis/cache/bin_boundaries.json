@@ -1,0 +1,16 @@
+{
+  "edge_quintile_boundaries": [
+    0.021496031433343887,
+    0.03691639006137848,
+    0.058868177235126495,
+    0.10320020467042923
+  ],
+  "ndvi_boundaries": [
+    0.0,
+    0.2,
+    0.4,
+    0.6
+  ],
+  "edge_bin_method": "GT B8 scipy.ndimage.sobel reflect, hypot; searchsorted right",
+  "gt_pixel_count": 154468352
+}

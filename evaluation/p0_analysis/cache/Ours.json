@@ -1,0 +1,18 @@
+{
+  "model": "Ours",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/mddnet_m_ablation/runs/M1_192/best.pt",
+  "checkpoint_sha256": "5a0aea703a40e44cc4fe0d2616395258252520b338f8288ac73866661467bcfe",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 24.24496603012085
+}

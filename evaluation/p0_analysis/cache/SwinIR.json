@@ -1,0 +1,18 @@
+{
+  "model": "SwinIR",
+  "shape": [
+    2357,
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "reflectance_range": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/suformer_kci/basicsr_priority_20261021/runs/swinir/best.pt",
+  "checkpoint_sha256": "bcff5bd9f522cf0fad0a47a698f739f6827a12535d87f9e7dfad38e8c09116d3",
+  "selection": "val100 PSNR best",
+  "elapsed_sec": 80.91294646263123
+}

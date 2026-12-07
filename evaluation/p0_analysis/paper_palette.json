@@ -1,0 +1,12 @@
+{
+  "Bicubic": "#A8B1B9",
+  "EDSR": "#8BB4D5",
+  "RCAN": "#77AFA0",
+  "SwinIR": "#AFA6CE",
+  "HAT": "#D8AB77",
+  "PFT": "#BFAF97",
+  "SSPSR": "#8CB6BC",
+  "ESSAformer": "#B5BC86",
+  "MSDformer": "#8FA3BE",
+  "Ours": "#B85D70"
+}

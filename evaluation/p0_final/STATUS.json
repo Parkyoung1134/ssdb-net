@@ -1,0 +1,8 @@
+{
+  "stage": "FINISHED",
+  "updated_at": "2026-10-26T21:38:53.420482",
+  "gpu_prechecks": "COMPLETE",
+  "training": "COMPLETE",
+  "new_model_evaluation": "COMPLETE",
+  "active_run": null
+}

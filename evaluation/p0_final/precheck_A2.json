@@ -1,0 +1,13 @@
+{
+  "protocol": "2026-10-20-fixed-val100-1000",
+  "passed": true,
+  "iterations": 1000,
+  "val_l1_0": 0.0057638575285283,
+  "val_l1_500": 0.0051577104270515,
+  "val_l1_1000": 0.004770241699418,
+  "train_l1_first50": 0.007289764834567861,
+  "train_l1_last50": 0.005914674116647753,
+  "finite_losses": true,
+  "nonfinite_grad_skips": 0,
+  "seconds_per_iter": 0.1892738795089535
+}

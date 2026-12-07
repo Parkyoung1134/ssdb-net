@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "models": [
+    "Bicubic",
+    "EDSR",
+    "RCAN",
+    "SwinIR",
+    "HAT",
+    "PFT",
+    "SSPSR",
+    "ESSAformer",
+    "MSDformer",
+    "Ours"
+  ],
+  "patches": 2357
+}

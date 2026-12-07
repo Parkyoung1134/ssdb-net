@@ -1,0 +1,8 @@
+{
+  "run": "sen2venus_v7_lambda_probe_100",
+  "n_steps": 100,
+  "mean_l1": 0.042129582399502395,
+  "mean_sam_rad": 0.2824030973017216,
+  "lambda_sam": 0.03729560936303297,
+  "formula": "0.25 * mean(L1) / mean(SAM_rad)"
+}

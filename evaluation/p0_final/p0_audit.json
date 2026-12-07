@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/home/yeonga/Desktop/SAT/results/mddnet_m_ablation/runs/M1_192/best.pt",
+  "checkpoint_sha256": "5a0aea703a40e44cc4fe0d2616395258252520b338f8288ac73866661467bcfe",
+  "evaluation": "/home/yeonga/Desktop/SAT/results/mddnet_m_ablation/evaluations/M1_192_5a0aea703a40/per_patch_metrics.csv",
+  "evaluation_sha256": "95028309e20283736ec14ce0d31d1148f02ba41958cfb39912054c935d6be038",
+  "best_step": 27000,
+  "source_last_step": 30000,
+  "n_patches": 2357,
+  "n_groups": 8
+}
